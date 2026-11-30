@@ -22,6 +22,19 @@ Nodig: **Python 3.12+** en **Node.js 20+**.
 De eerste keer maakt dit een Python-omgeving, installeert alles, bouwt de frontend en opent
 `http://localhost:8765`. Daarna start je het steeds met hetzelfde commando (sneller met `-NoBuild`).
 
+### Met één klik openen
+
+Draai eenmalig:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\snelkoppeling-maken.ps1
+```
+
+Dan staat er een knop **Garmin Dashboard** op je bureaublad en in het Startmenu. Klik erop: het dashboard start
+onzichtbaar op de achtergrond en opent in een eigen venster. Sluit je het venster, dan blijft het op de achtergrond
+draaien (zodat het om 07:00 kan ophalen). Uitzetten doe je met **Garmin Dashboard stoppen** in het Startmenu.
+Wil je dat het ook start als je inlogt, draai het script dan met `-MetWindows`. Map verplaatst? Draai het script opnieuw.
+
 Je ziet eerst een **voorbeeldprofiel** met verzonnen data. Klik op **Koppel je Garmin** of kies
 **Account toevoegen** in het profielmenu.
 
